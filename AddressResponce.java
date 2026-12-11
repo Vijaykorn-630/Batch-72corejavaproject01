@@ -1,4 +1,4 @@
-package com.vcube.EmployeeService.Responce;
+package com.vcube.AddressService.Responce;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -10,6 +10,5 @@ public class AddressResponce {
 	Integer id;
 	String city;
 	String state;
-	
 
 }
