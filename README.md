@@ -1,6 +1,7 @@
 
-# 👋 Hi, I'm Vijay
-
+<p align="center">
+  <img src="banner.png" width="100%">
+</p>
 ### Java Full Stack Developer | Fresher
 
 Welcome to my GitHub profile!
