@@ -14,37 +14,12 @@ I am a passionate fresher interested in building real-world applications using J
 - 🎯 Looking for an opportunity to start my career as a Software Developer
 
 ---
+## 🛠️ Tech Stack
 
-🛠️ Technical Skills
-
-Programming Languages
-
-- Java
-- JavaScript
-
-Frontend
-
-- HTML
-- CSS
-- React (if applicable)
-
-Backend
-
-- Core Java
-- Spring Boot
-- REST APIs
-
-Database
-
-- MySQL
-
-Tools
-
-- Git
-- GitHub
-- VS Code
-- Eclipse / IntelliJ IDEA (if applicable)
-
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
+![Spring Boot](https://img.shields.io/badge/SpringBoot-green?style=for-the-badge&logo=springboot)
+![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
+![Git](https://img.shields.io/badge/Git-red?style=for-the-badge&logo=git)
 ---
 
 🚀 My Projects
