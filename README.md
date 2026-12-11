@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="banner.png" width="100%">
+  <img src="Java Developer Portfolio Banner.png" width="100%">
 </p>
 ### Java Full Stack Developer | Fresher
 
