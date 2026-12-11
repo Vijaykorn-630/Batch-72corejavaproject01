@@ -59,3 +59,12 @@ I am a passionate fresher interested in building real-world applications using J
 ⭐ Thanks for visiting my profile!
 
 Building Skills | Creating Projects | Growing Every Day 🚀
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vijaykorn-630&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vijaykorn-630&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Vijaykorn-630&theme=tokyonight)
+
