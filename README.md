@@ -68,3 +68,9 @@ Building Skills | Creating Projects | Growing Every Day 🚀
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Vijaykorn-630&theme=tokyonight)
 
+
+## 💫 My Developer Journey
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer;Spring+Boot+Enthusiast;Learning+Microservices;Building+Real+World+Projects" />
+</p>
