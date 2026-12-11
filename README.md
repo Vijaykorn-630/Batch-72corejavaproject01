@@ -33,3 +33,12 @@ I'm a Computer Science Engineering graduate passionate about Java Backend and Fu
 
 ---
 ⭐ Thank you for visiting my profile!
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vijaykorn-630&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vijaykorn-630&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Vijaykorn-630&theme=tokyonight)
+
