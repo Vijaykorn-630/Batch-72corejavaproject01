@@ -13,15 +13,12 @@ I'm a Computer Science Engineering graduate passionate about Java Backend and Fu
 - 🗄️ Working with MySQL
 - 🎯 Looking for Java Developer opportunities
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-- Java
-- Spring Boot
-- MySQL
-- REST APIs
-- Hibernate / JPA
-- HTML, CSS, JavaScript
-- Git & GitHub
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
+![Spring Boot](https://img.shields.io/badge/SpringBoot-green?style=for-the-badge&logo=springboot)
+![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
+![Git](https://img.shields.io/badge/Git-red?style=for-the-badge&logo=git)
 
 ## 📂 Projects
 
