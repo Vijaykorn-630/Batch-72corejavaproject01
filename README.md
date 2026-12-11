@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Java Developer Portfolio Banner.png" width="100%">
+</p>
+
 👋 Hi, I'm Vijay Kornepati
 
 💻 Aspiring Java Full Stack Developer | Software Developer
